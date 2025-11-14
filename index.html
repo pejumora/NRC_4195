@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Mi Web Site</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="Pie.css" />
+  </head>
+  <body>
+    <!--Menu-->
+    <nav class="topheader">
+      <a href="" class="logo">
+        <img height="" width="" src="img/bancom_logo_black_letter.png" alt="" />
+      </a>
+
+      <ul class="Menu-Horizontal">
+        <li><a href="">Banca Virtual</a></li>
+        <li>
+          <a href="">Productos</a>
+          <ul class="Menu-Vertical">
+            <li><a href="">Cuentas Depositos</a></li>
+            <li><a href="">Prestamos Creditos</a></li>
+            <li><a href="">Tarjetas</a></li>
+            <li><a href="">Servicios Adicionales</a></li>
+          </ul>
+        </li>
+        <li><a href="">Promociones</a></li>
+        <li><a href="">Contactanos</a></li>
+        <li><a href="">Ayuda</a></li>
+      </ul>
+    </nav>
+    <!--SECCION BANCA-->
+    <section class="seccion-banca">
+      <div class="div-gral-banca">
+        <div class="div-banca-texto">
+          <h2>Secion Banca</h2>
+          <p>
+            La banca es una industria que provee servicios financieros a
+            individuos, empresas y gobiernos, incluyendo préstamos, depósitos y
+            gestión de inversiones.
+          </p>
+          <p>
+            En otras palabras, la banca representa una actividad económica que
+            se dedica a la intermediación financiera presente prácticamente en
+            todos los países del mundo y se encarga de recibir, guardar y
+            prestar dinero, así como ofrecer una amplia gama de servicios
+            financieros y de inversión a personas y empresas. Es decir, su
+            objetivo principal es administrar el dinero y los recursos
+            financieros de sus clientes.
+          </p>
+        </div>
+
+        <div class="div-banca-img">
+          <img src="img/beneficios-banca-etica.jpg" />
+        </div>
+      </div>
+    </section>
+    <!--SECCION PROMOCIONES-->
+    <section class="seccion-promo">
+      <div class="div-gral-promo">
+        <div class="div-promo-texto">
+          <h2>Seccion Promociones</h2>
+          <p>
+            El propósito de una promoción puede tener una amplia gama,
+            incluyendo: Aumentos de ventas, nueva aceptación del producto, la
+            creación de valor de marca, posicionamiento, represalias de la
+            competencia, o la creación de una imagen corporativa.
+          </p>
+          <p>
+            El plazo de la promoción es por lo general, utilizado internamente
+            por la empresa de marketing, pero no normalmente al público o el
+            mercado, donde frases como "oferta especial" son más comunes.
+            Ejemplos de una, a largo plazo, y la promoción a gran escala
+            totalmente integrado son Mis Premios Coca-Cola en los EE. UU. o Zona
+            de Coca-Cola en el Reino Unido y Pepsi Stuff
+          </p>
+        </div>
+
+        <div class="div-promo-video">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/2nIhyAcmOzA?si=jZhpO6783w_tB-FA"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+    <section class="seccion-formulario">
+      <div class="div-cont-formulario">
+        <h2>Formulario de Registro</h2>
+        <p>Complete todos los campos</p>
+        <form class="formulario">
+          <!--input/label-->
+          <div class="campo">
+            <label for="nombre">Nombres Completos</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nambre"
+              placeholder="Ingrese sus nombres"
+            />
+          </div>
+          <!--Lista Despegable-->
+          <div class="campo">
+            <label for="nombre">Pais:</label>
+            <select id="pais" name="pais">
+              <option value="">seleccione un pais</option>
+              <option value="peru">Peru</option>
+              <option value="argentina">Argentina</option>
+              <option value="brazil">Brazil</option>
+            </select>
+          </div>
+          <!--checkbox-->
+          <div class="campo">
+            <label>Intereses:</label>
+            <ul class="lista-checkbox">
+              <li>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="intereses"
+                    value="a"
+                  />Noooo</label
+                >
+              </li>
+              <li>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="intereses"
+                    value="b"
+                  />Copie</label
+                >
+              </li>
+              <li>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="intereses"
+                    value="c"
+                  />loooo</label
+                >
+              </li>
+              <li>
+                <label
+                  ><input
+                    type="checkbox"
+                    name="intereses"
+                    value="c"
+                  />mismo</label
+                >
+              </li>
+            </ul>
+          </div>
+          <!--radio-->
+          <div class="campo">
+            <label>Sexo:</label>
+            <ul class="lista-radio">
+              <li>
+                <label
+                  ><input type="radio" name="sexo" value="m" />Masculino</label
+                >
+              </li>
+              <li>
+                <label
+                  ><input type="radio" name="sexo" value="f" />Femenino</label
+                >
+              </li>
+            </ul>
+          </div>
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+    <!-- PIE DE PAGINA -->
+
+    <section id="footer">
+      <footer class="footer">
+        <div class="footer-container">
+          <!-- Logo y nombre de sitio -->
+          <div class="footer-brand">
+            <img
+              src="img/bancom_logo_black_letter.png"
+              alt="Logo"
+              class="footer-logo"
+            />
+            <p>SENATI</p>
+            <small>© 2025 Todos los derechos reservados</small>
+          </div>
+
+          <!-- Enlaces legales -->
+          <div class="footer-links">
+            <h4>Legal</h4>
+            <a href="/Documentos/3.politica-privacidad.pdf"
+              >Política de Privacidad</a
+            >
+            <!-- Dentro de href llama a un documento pdf con la poltica-->
+            <a href="#">Términos y Condiciones</a>
+            <!-- Dentro de href llama a un documento pdf con los terminos y condiciones-->
+            <a href="/Documentos/LeyProteccionDatos.pdf">Protección de Datos</a>
+          </div>
+
+          <!-- Redes sociales con íconos personalizados -->
+          <div class="footer-social">
+            <h4>Síguenos</h4>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145802.png"
+                alt="Facebook"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145812.png"
+                alt="Instagram"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145807.png"
+                alt="LinkedIn"
+                class="social-icon"
+            /></a>
+            <a href="#"
+              ><img
+                src="https://cdn-icons-png.flaticon.com/512/145/145806.png"
+                alt="Twitter"
+                class="social-icon"
+            /></a>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </body>
+</html>
